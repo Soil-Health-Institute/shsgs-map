@@ -1,0 +1,1658 @@
+<VRTDataset rasterXSize="153999" rasterYSize="96754">
+  <SRS dataAxisToSRSAxisMapping="1,2">PROJCS["NAD83 / Conus Albers",GEOGCS["NAD83",DATUM["North_American_Datum_1983",SPHEROID["GRS 1980",6378137,298.257222101,AUTHORITY["EPSG","7019"]],AUTHORITY["EPSG","6269"]],PRIMEM["Greenwich",0,AUTHORITY["EPSG","8901"]],UNIT["degree",0.0174532925199433,AUTHORITY["EPSG","9122"]],AUTHORITY["EPSG","4269"]],PROJECTION["Albers_Conic_Equal_Area"],PARAMETER["latitude_of_center",23],PARAMETER["longitude_of_center",-96],PARAMETER["standard_parallel_1",29.5],PARAMETER["standard_parallel_2",45.5],PARAMETER["false_easting",0],PARAMETER["false_northing",0],UNIT["metre",1,AUTHORITY["EPSG","9001"]],AXIS["Easting",EAST],AXIS["Northing",NORTH],AUTHORITY["EPSG","5070"]]</SRS>
+  <GeoTransform> -2.3561550000000000e+06,  3.0000000000000000e+01,  0.0000000000000000e+00,  3.1726350000000000e+06,  0.0000000000000000e+00, -3.0000000000000000e+01</GeoTransform>
+  <VRTRasterBand dataType="Byte" band="1">
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MAXIMUM">64</MDI>
+      <MDI key="STATISTICS_MEAN">41.341754030598</MDI>
+      <MDI key="STATISTICS_MINIMUM">1</MDI>
+      <MDI key="STATISTICS_STDDEV">14.574043751154</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">56.77</MDI>
+    </Metadata>
+    <NoDataValue>255</NoDataValue>
+    <ColorInterp>Palette</ColorInterp>
+    <ColorTable>
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="210" c3="112" c4="255" />
+      <Entry c1="230" c2="159" c3="0" c4="255" />
+      <Entry c1="61" c2="42" c3="0" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="200" c2="231" c3="249" c4="255" />
+      <Entry c1="92" c2="182" c3="235" c4="255" />
+      <Entry c1="18" c2="99" c3="145" c4="255" />
+      <Entry c1="9" c2="49" c3="72" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="133" c2="255" c3="222" c4="255" />
+      <Entry c1="31" c2="255" c3="195" c4="255" />
+      <Entry c1="0" c2="163" c3="120" c4="255" />
+      <Entry c1="0" c2="61" c3="45" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="244" c2="240" c3="123" c4="255" />
+      <Entry c1="226" c2="220" c3="18" c4="255" />
+      <Entry c1="131" c2="127" c3="11" c4="255" />
+      <Entry c1="56" c2="54" c3="5" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="176" c3="112" c4="255" />
+      <Entry c1="255" c2="120" c3="10" c4="255" />
+      <Entry c1="163" c2="73" c3="0" c4="255" />
+      <Entry c1="61" c2="27" c3="0" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="221" c2="167" c3="196" c4="255" />
+      <Entry c1="186" c2="79" c3="136" c4="255" />
+      <Entry c1="118" c2="46" c3="85" c4="255" />
+      <Entry c1="44" c2="17" c3="32" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="255" />
+      <Entry c1="255" c2="255" c3="255" c4="0" />
+    </ColorTable>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_01_01_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_01_02_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="8192" yOff="0" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_01_03_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="16384" yOff="0" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_01_04_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="24576" yOff="0" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_01_05_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="32768" yOff="0" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_01_06_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="40960" yOff="0" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_01_07_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="49152" yOff="0" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_01_10_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="73728" yOff="0" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_01_18_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="139264" yOff="0" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_01_19_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="6543" RasterYSize="8192" DataType="Byte" BlockXSize="6543" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="6543" ySize="8192" />
+      <DstRect xOff="147456" yOff="0" xSize="6543" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_01_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="0" yOff="8192" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_02_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="8192" yOff="8192" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_03_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="16384" yOff="8192" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_04_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="24576" yOff="8192" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_05_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="32768" yOff="8192" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_06_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="40960" yOff="8192" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_07_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="49152" yOff="8192" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_08_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="57344" yOff="8192" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_09_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="65536" yOff="8192" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_10_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="73728" yOff="8192" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_11_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="81920" yOff="8192" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_12_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="90112" yOff="8192" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_13_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="98304" yOff="8192" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_14_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="106496" yOff="8192" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_18_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="139264" yOff="8192" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_19_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="6543" RasterYSize="8192" DataType="Byte" BlockXSize="6543" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="6543" ySize="8192" />
+      <DstRect xOff="147456" yOff="8192" xSize="6543" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_20_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="4096" RasterYSize="4096" DataType="Byte" BlockXSize="4096" BlockYSize="2" />
+      <SrcRect xOff="0" yOff="0" xSize="4096" ySize="4096" />
+      <DstRect xOff="77824" yOff="4096" xSize="4096" ySize="4096" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_01_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="0" yOff="16384" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_02_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="8192" yOff="16384" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_03_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="16384" yOff="16384" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_04_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="24576" yOff="16384" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_05_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="32768" yOff="16384" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_06_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="40960" yOff="16384" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_07_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="49152" yOff="16384" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_08_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="57344" yOff="16384" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_09_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="65536" yOff="16384" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_10_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="73728" yOff="16384" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_11_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="81920" yOff="16384" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_12_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="90112" yOff="16384" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_13_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="98304" yOff="16384" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_14_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="106496" yOff="16384" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_16_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="122880" yOff="16384" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_17_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="131072" yOff="16384" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_18_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="139264" yOff="16384" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_19_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="6543" RasterYSize="8192" DataType="Byte" BlockXSize="6543" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="6543" ySize="8192" />
+      <DstRect xOff="147456" yOff="16384" xSize="6543" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_01_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="0" yOff="24576" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_02_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="8192" yOff="24576" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_03_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="16384" yOff="24576" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_04_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="24576" yOff="24576" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_05_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="32768" yOff="24576" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_06_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="40960" yOff="24576" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_07_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="49152" yOff="24576" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_08_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="57344" yOff="24576" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_09_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="65536" yOff="24576" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_10_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="73728" yOff="24576" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_11_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="81920" yOff="24576" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_12_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="90112" yOff="24576" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_13_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="98304" yOff="24576" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_14_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="106496" yOff="24576" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_15_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="114688" yOff="24576" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_16_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="122880" yOff="24576" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_17_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="131072" yOff="24576" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_18_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="139264" yOff="24576" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_19_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="6543" RasterYSize="8192" DataType="Byte" BlockXSize="6543" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="6543" ySize="8192" />
+      <DstRect xOff="147456" yOff="24576" xSize="6543" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_01_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="0" yOff="32768" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_02_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="8192" yOff="32768" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_03_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="16384" yOff="32768" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_04_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="24576" yOff="32768" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_05_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="32768" yOff="32768" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_06_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="40960" yOff="32768" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_07_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="49152" yOff="32768" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_08_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="57344" yOff="32768" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_09_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="65536" yOff="32768" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_10_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="73728" yOff="32768" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_11_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="81920" yOff="32768" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_12_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="90112" yOff="32768" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_13_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="98304" yOff="32768" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_14_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="106496" yOff="32768" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_15_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="114688" yOff="32768" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_16_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="122880" yOff="32768" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_17_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="131072" yOff="32768" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_18_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="139264" yOff="32768" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_01_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="0" yOff="40960" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_02_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="8192" yOff="40960" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_03_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="16384" yOff="40960" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_04_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="24576" yOff="40960" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_05_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="32768" yOff="40960" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_06_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="40960" yOff="40960" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_07_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="49152" yOff="40960" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_08_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="57344" yOff="40960" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_09_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="65536" yOff="40960" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_10_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="73728" yOff="40960" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_11_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="81920" yOff="40960" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_12_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="90112" yOff="40960" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_13_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="98304" yOff="40960" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_14_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="106496" yOff="40960" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_15_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="114688" yOff="40960" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_16_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="122880" yOff="40960" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_17_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="131072" yOff="40960" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_01_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="0" yOff="49152" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_02_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="8192" yOff="49152" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_03_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="16384" yOff="49152" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_04_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="24576" yOff="49152" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_05_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="32768" yOff="49152" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_06_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="40960" yOff="49152" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_07_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="49152" yOff="49152" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_08_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="57344" yOff="49152" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_09_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="65536" yOff="49152" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_10_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="73728" yOff="49152" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_11_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="81920" yOff="49152" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_12_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="90112" yOff="49152" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_13_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="98304" yOff="49152" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_14_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="106496" yOff="49152" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_15_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="114688" yOff="49152" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_16_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="122880" yOff="49152" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_17_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="131072" yOff="49152" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_18_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="139264" yOff="49152" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_01_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="0" yOff="57344" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_02_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="8192" yOff="57344" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_03_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="16384" yOff="57344" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_04_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="24576" yOff="57344" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_05_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="32768" yOff="57344" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_06_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="40960" yOff="57344" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_07_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="49152" yOff="57344" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_08_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="57344" yOff="57344" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_09_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="65536" yOff="57344" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_10_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="73728" yOff="57344" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_11_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="81920" yOff="57344" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_12_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="90112" yOff="57344" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_13_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="98304" yOff="57344" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_14_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="106496" yOff="57344" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_15_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="114688" yOff="57344" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_16_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="122880" yOff="57344" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_17_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="131072" yOff="57344" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_03_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="16384" yOff="65536" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_04_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="24576" yOff="65536" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_05_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="32768" yOff="65536" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_06_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="40960" yOff="65536" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_07_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="49152" yOff="65536" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_08_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="57344" yOff="65536" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_09_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="65536" yOff="65536" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_10_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="73728" yOff="65536" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_11_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="81920" yOff="65536" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_12_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="90112" yOff="65536" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_13_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="98304" yOff="65536" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_14_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="106496" yOff="65536" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_15_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="114688" yOff="65536" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_16_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="122880" yOff="65536" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_10_06_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="40960" yOff="73728" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_10_07_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="49152" yOff="73728" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_10_08_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="57344" yOff="73728" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_10_09_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="65536" yOff="73728" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_10_10_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="73728" yOff="73728" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_10_11_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="81920" yOff="73728" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_10_12_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="90112" yOff="73728" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_10_13_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="98304" yOff="73728" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_10_14_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="106496" yOff="73728" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_10_15_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="114688" yOff="73728" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_10_16_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="122880" yOff="73728" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_11_07_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="49152" yOff="81920" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_11_08_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="57344" yOff="81920" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_11_09_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="65536" yOff="81920" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_11_10_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="73728" yOff="81920" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_11_11_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="81920" yOff="81920" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_11_12_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="90112" yOff="81920" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_11_13_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="98304" yOff="81920" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_11_15_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="114688" yOff="81920" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_11_16_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="122880" yOff="81920" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_11_17_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
+      <DstRect xOff="131072" yOff="81920" xSize="8192" ySize="8192" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_12_09_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="6642" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="6642" />
+      <DstRect xOff="65536" yOff="90112" xSize="8192" ySize="6642" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_12_10_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="6642" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="6642" />
+      <DstRect xOff="73728" yOff="90112" xSize="8192" ySize="6642" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_12_16_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="6642" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="6642" />
+      <DstRect xOff="122880" yOff="90112" xSize="8192" ySize="6642" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+    <ComplexSource>
+      <SourceFilename relativeToVRT="1">SHG_SSURGO_12_17_color.tif</SourceFilename>
+      <SourceBand>1</SourceBand>
+      <SourceProperties RasterXSize="8192" RasterYSize="6642" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
+      <SrcRect xOff="0" yOff="0" xSize="8192" ySize="6642" />
+      <DstRect xOff="131072" yOff="90112" xSize="8192" ySize="6642" />
+      <NODATA>255</NODATA>
+    </ComplexSource>
+  </VRTRasterBand>
+</VRTDataset>
