@@ -2,14 +2,6 @@
   <SRS dataAxisToSRSAxisMapping="1,2">PROJCS["NAD83 / Conus Albers",GEOGCS["NAD83",DATUM["North_American_Datum_1983",SPHEROID["GRS 1980",6378137,298.257222101,AUTHORITY["EPSG","7019"]],AUTHORITY["EPSG","6269"]],PRIMEM["Greenwich",0,AUTHORITY["EPSG","8901"]],UNIT["degree",0.0174532925199433,AUTHORITY["EPSG","9122"]],AUTHORITY["EPSG","4269"]],PROJECTION["Albers_Conic_Equal_Area"],PARAMETER["latitude_of_center",23],PARAMETER["longitude_of_center",-96],PARAMETER["standard_parallel_1",29.5],PARAMETER["standard_parallel_2",45.5],PARAMETER["false_easting",0],PARAMETER["false_northing",0],UNIT["metre",1,AUTHORITY["EPSG","9001"]],AXIS["Easting",EAST],AXIS["Northing",NORTH],AUTHORITY["EPSG","5070"]]</SRS>
   <GeoTransform> -2.3561550000000000e+06,  3.0000000000000000e+01,  0.0000000000000000e+00,  3.1726350000000000e+06,  0.0000000000000000e+00, -3.0000000000000000e+01</GeoTransform>
   <VRTRasterBand dataType="Byte" band="1">
-    <Metadata>
-      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
-      <MDI key="STATISTICS_MAXIMUM">64</MDI>
-      <MDI key="STATISTICS_MEAN">41.341754030598</MDI>
-      <MDI key="STATISTICS_MINIMUM">1</MDI>
-      <MDI key="STATISTICS_STDDEV">14.574043751154</MDI>
-      <MDI key="STATISTICS_VALID_PERCENT">56.77</MDI>
-    </Metadata>
     <NoDataValue>255</NoDataValue>
     <ColorInterp>Palette</ColorInterp>
     <ColorTable>
@@ -270,1384 +262,1384 @@
       <Entry c1="255" c2="255" c3="255" c4="255" />
       <Entry c1="255" c2="255" c3="255" c4="0" />
     </ColorTable>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_01_01_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_01_01.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_01_02_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_01_02.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="8192" yOff="0" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_01_03_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_01_03.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="16384" yOff="0" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_01_04_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_01_04.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="24576" yOff="0" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_01_05_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_01_05.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="32768" yOff="0" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_01_06_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_01_06.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="40960" yOff="0" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_01_07_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_01_07.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="49152" yOff="0" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_01_10_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_01_10.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="73728" yOff="0" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_01_18_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_01_18.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="139264" yOff="0" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_01_19_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_01_19.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="6543" RasterYSize="8192" DataType="Byte" BlockXSize="6543" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="6543" ySize="8192" />
       <DstRect xOff="147456" yOff="0" xSize="6543" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_01_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_02_01.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="0" yOff="8192" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_02_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_02_02.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="8192" yOff="8192" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_03_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_02_03.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="16384" yOff="8192" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_04_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_02_04.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="24576" yOff="8192" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_05_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_02_05.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="32768" yOff="8192" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_06_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_02_06.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="40960" yOff="8192" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_07_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_02_07.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="49152" yOff="8192" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_08_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_02_08.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="57344" yOff="8192" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_09_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_02_09.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="65536" yOff="8192" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_10_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_02_10.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="73728" yOff="8192" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_11_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_02_11.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="81920" yOff="8192" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_12_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_02_12.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="90112" yOff="8192" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_13_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_02_13.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="98304" yOff="8192" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_14_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_02_14.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="106496" yOff="8192" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_18_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_02_18.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="139264" yOff="8192" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_19_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_02_19.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="6543" RasterYSize="8192" DataType="Byte" BlockXSize="6543" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="6543" ySize="8192" />
       <DstRect xOff="147456" yOff="8192" xSize="6543" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_02_20_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_02_20.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="4096" RasterYSize="4096" DataType="Byte" BlockXSize="4096" BlockYSize="2" />
       <SrcRect xOff="0" yOff="0" xSize="4096" ySize="4096" />
       <DstRect xOff="77824" yOff="4096" xSize="4096" ySize="4096" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_01_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_03_01.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="0" yOff="16384" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_02_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_03_02.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="8192" yOff="16384" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_03_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_03_03.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="16384" yOff="16384" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_04_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_03_04.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="24576" yOff="16384" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_05_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_03_05.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="32768" yOff="16384" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_06_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_03_06.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="40960" yOff="16384" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_07_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_03_07.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="49152" yOff="16384" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_08_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_03_08.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="57344" yOff="16384" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_09_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_03_09.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="65536" yOff="16384" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_10_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_03_10.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="73728" yOff="16384" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_11_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_03_11.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="81920" yOff="16384" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_12_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_03_12.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="90112" yOff="16384" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_13_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_03_13.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="98304" yOff="16384" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_14_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_03_14.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="106496" yOff="16384" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_16_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_03_16.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="122880" yOff="16384" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_17_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_03_17.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="131072" yOff="16384" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_18_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_03_18.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="139264" yOff="16384" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_03_19_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_03_19.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="6543" RasterYSize="8192" DataType="Byte" BlockXSize="6543" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="6543" ySize="8192" />
       <DstRect xOff="147456" yOff="16384" xSize="6543" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_01_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_04_01.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="0" yOff="24576" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_02_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_04_02.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="8192" yOff="24576" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_03_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_04_03.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="16384" yOff="24576" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_04_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_04_04.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="24576" yOff="24576" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_05_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_04_05.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="32768" yOff="24576" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_06_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_04_06.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="40960" yOff="24576" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_07_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_04_07.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="49152" yOff="24576" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_08_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_04_08.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="57344" yOff="24576" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_09_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_04_09.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="65536" yOff="24576" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_10_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_04_10.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="73728" yOff="24576" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_11_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_04_11.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="81920" yOff="24576" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_12_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_04_12.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="90112" yOff="24576" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_13_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_04_13.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="98304" yOff="24576" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_14_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_04_14.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="106496" yOff="24576" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_15_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_04_15.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="114688" yOff="24576" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_16_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_04_16.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="122880" yOff="24576" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_17_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_04_17.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="131072" yOff="24576" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_18_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_04_18.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="139264" yOff="24576" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_04_19_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_04_19.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="6543" RasterYSize="8192" DataType="Byte" BlockXSize="6543" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="6543" ySize="8192" />
       <DstRect xOff="147456" yOff="24576" xSize="6543" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_01_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_05_01.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="0" yOff="32768" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_02_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_05_02.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="8192" yOff="32768" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_03_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_05_03.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="16384" yOff="32768" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_04_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_05_04.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="24576" yOff="32768" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_05_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_05_05.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="32768" yOff="32768" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_06_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_05_06.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="40960" yOff="32768" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_07_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_05_07.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="49152" yOff="32768" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_08_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_05_08.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="57344" yOff="32768" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_09_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_05_09.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="65536" yOff="32768" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_10_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_05_10.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="73728" yOff="32768" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_11_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_05_11.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="81920" yOff="32768" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_12_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_05_12.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="90112" yOff="32768" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_13_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_05_13.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="98304" yOff="32768" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_14_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_05_14.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="106496" yOff="32768" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_15_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_05_15.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="114688" yOff="32768" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_16_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_05_16.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="122880" yOff="32768" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_17_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_05_17.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="131072" yOff="32768" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_05_18_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_05_18.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="139264" yOff="32768" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_01_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_06_01.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="0" yOff="40960" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_02_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_06_02.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="8192" yOff="40960" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_03_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_06_03.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="16384" yOff="40960" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_04_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_06_04.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="24576" yOff="40960" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_05_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_06_05.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="32768" yOff="40960" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_06_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_06_06.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="40960" yOff="40960" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_07_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_06_07.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="49152" yOff="40960" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_08_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_06_08.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="57344" yOff="40960" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_09_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_06_09.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="65536" yOff="40960" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_10_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_06_10.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="73728" yOff="40960" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_11_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_06_11.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="81920" yOff="40960" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_12_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_06_12.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="90112" yOff="40960" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_13_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_06_13.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="98304" yOff="40960" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_14_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_06_14.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="106496" yOff="40960" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_15_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_06_15.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="114688" yOff="40960" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_16_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_06_16.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="122880" yOff="40960" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_06_17_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_06_17.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="131072" yOff="40960" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_01_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_07_01.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="0" yOff="49152" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_02_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_07_02.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="8192" yOff="49152" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_03_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_07_03.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="16384" yOff="49152" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_04_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_07_04.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="24576" yOff="49152" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_05_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_07_05.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="32768" yOff="49152" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_06_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_07_06.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="40960" yOff="49152" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_07_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_07_07.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="49152" yOff="49152" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_08_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_07_08.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="57344" yOff="49152" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_09_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_07_09.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="65536" yOff="49152" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_10_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_07_10.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="73728" yOff="49152" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_11_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_07_11.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="81920" yOff="49152" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_12_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_07_12.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="90112" yOff="49152" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_13_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_07_13.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="98304" yOff="49152" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_14_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_07_14.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="106496" yOff="49152" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_15_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_07_15.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="114688" yOff="49152" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_16_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_07_16.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="122880" yOff="49152" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_17_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_07_17.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="131072" yOff="49152" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_07_18_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_07_18.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="139264" yOff="49152" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_01_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_08_01.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="0" yOff="57344" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_02_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_08_02.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="8192" yOff="57344" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_03_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_08_03.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="16384" yOff="57344" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_04_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_08_04.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="24576" yOff="57344" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_05_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_08_05.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="32768" yOff="57344" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_06_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_08_06.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="40960" yOff="57344" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_07_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_08_07.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="49152" yOff="57344" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_08_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_08_08.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="57344" yOff="57344" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_09_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_08_09.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="65536" yOff="57344" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_10_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_08_10.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="73728" yOff="57344" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_11_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_08_11.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="81920" yOff="57344" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_12_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_08_12.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="90112" yOff="57344" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_13_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_08_13.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="98304" yOff="57344" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_14_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_08_14.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="106496" yOff="57344" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_15_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_08_15.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="114688" yOff="57344" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_16_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_08_16.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="122880" yOff="57344" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_08_17_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_08_17.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="131072" yOff="57344" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_03_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_09_03.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="16384" yOff="65536" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_04_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_09_04.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="24576" yOff="65536" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_05_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_09_05.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="32768" yOff="65536" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_06_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_09_06.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="40960" yOff="65536" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_07_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_09_07.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="49152" yOff="65536" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_08_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_09_08.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="57344" yOff="65536" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_09_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_09_09.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="65536" yOff="65536" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_10_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_09_10.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="73728" yOff="65536" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_11_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_09_11.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="81920" yOff="65536" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_12_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_09_12.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="90112" yOff="65536" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_13_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_09_13.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="98304" yOff="65536" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_14_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_09_14.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="106496" yOff="65536" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_15_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_09_15.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="114688" yOff="65536" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_09_16_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_09_16.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="122880" yOff="65536" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_10_06_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_10_06.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="40960" yOff="73728" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_10_07_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_10_07.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="49152" yOff="73728" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_10_08_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_10_08.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="57344" yOff="73728" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_10_09_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_10_09.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="65536" yOff="73728" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_10_10_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_10_10.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="73728" yOff="73728" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_10_11_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_10_11.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="81920" yOff="73728" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_10_12_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_10_12.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="90112" yOff="73728" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_10_13_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_10_13.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="98304" yOff="73728" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_10_14_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_10_14.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="106496" yOff="73728" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_10_15_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_10_15.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="114688" yOff="73728" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_10_16_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_10_16.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="122880" yOff="73728" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_11_07_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_11_07.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="49152" yOff="81920" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_11_08_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_11_08.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="57344" yOff="81920" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_11_09_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_11_09.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="65536" yOff="81920" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_11_10_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_11_10.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="73728" yOff="81920" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_11_11_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_11_11.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="81920" yOff="81920" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_11_12_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_11_12.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="90112" yOff="81920" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_11_13_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_11_13.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="98304" yOff="81920" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_11_15_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_11_15.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="114688" yOff="81920" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_11_16_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_11_16.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="122880" yOff="81920" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_11_17_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_11_17.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="8192" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="8192" />
       <DstRect xOff="131072" yOff="81920" xSize="8192" ySize="8192" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_12_09_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_12_09.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="6642" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="6642" />
       <DstRect xOff="65536" yOff="90112" xSize="8192" ySize="6642" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_12_10_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_12_10.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="6642" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="6642" />
       <DstRect xOff="73728" yOff="90112" xSize="8192" ySize="6642" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_12_16_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_12_16.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="6642" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="6642" />
       <DstRect xOff="122880" yOff="90112" xSize="8192" ySize="6642" />
       <NODATA>255</NODATA>
     </ComplexSource>
-    <ComplexSource>
-      <SourceFilename relativeToVRT="1">SHG_SSURGO_12_17_color.tif</SourceFilename>
+    <ComplexSource resampling="nearest">
+      <SourceFilename relativeToVRT="1">tifs/gNATSGO_shsg_12_17.tif</SourceFilename>
       <SourceBand>1</SourceBand>
       <SourceProperties RasterXSize="8192" RasterYSize="6642" DataType="Byte" BlockXSize="8192" BlockYSize="1" />
       <SrcRect xOff="0" yOff="0" xSize="8192" ySize="6642" />
